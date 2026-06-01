@@ -1,0 +1,16 @@
+[
+  {
+    "id": "001",
+    "type": "single",
+    "stem": "你觉得比较好用的AI工具是哪个？",
+    "options": [
+      "豆包",
+      "千问",
+      "GPT",
+      "小米"
+    ],
+    "answer": "GPT",
+    "enabled": true,
+    "weight": 1.0
+  }
+]

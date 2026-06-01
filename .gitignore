@@ -1,0 +1,34 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Backend runtime data that should stay local
+backend/data/*.tmp
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Build artifacts
+build/
+release/
+*.spec
+
+# Logs
+*.log
+
+# Local assistant/cache
+.cursor-local-assistant-v2/
+
+# Reference materials (not app source)
+reference/
